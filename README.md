@@ -159,7 +159,7 @@ Discover official and community modules from the [Modules Catalog](https://testc
  - [testcontainers-Flyway](https://github.com/testcontainers/testcontainers-dotnet/tree/develop/examples/Flyway)
 
 ## Testcontainers and Liquibase
-- [actual-schema-gradle-plugin](https://github.com/YRashid/actual-schema-gradle-plugin) - Gradle plugin that uses Testcontainers to generate the final PostgreSQL schema.sql from Liquibase migrations.
+- [Actual Schema](https://github.com/YRashid/actual-schema) - Generates a single `schema.sql` file with the final PostgreSQL schema by applying Liquibase migrations in Testcontainers. Supports Gradle and Maven.
    
 ## Testcontainers and Tigerbeetle 
  - [testcontainers-Tigerbeetle](https://github.com/mkadirtan/testcontainers-tigerbeetle-go?tab=readme-ov-file)
